@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Menu Explorer</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>Menu Explorer</h1>
+
+        <p>Discover recipes and create your own menu</p>
+
+        <form id="search-form">
+
+            <label for="search-input">
+                Search Meals
+            </label>
+
+            <input
+                type="text"
+                id="search-input"
+                placeholder="Enter meal name">
+
+            <button
+                type="submit"
+                id="search-button">
+                Search
+            </button>
+
+        </form>
+
+        <div class="category-container">
+
+            <label for="category-select">
+                Category
+            </label>
+
+            <select id="category-select">
+
+                <option value="">
+                    Select Category
+                </option>
+
+            </select>
+
+        </div>
+
+    </header>
+
+    <main>
+
+        <section class="results-section">
+
+            <h2>Search Results</h2>
+
+            <p id="status" role="status">
+                Search for your favourite meal
+            </p>
+
+            <div id="results" class="meal-grid">
+            </div>
+
+        </section>
+
+        <aside class="menu-section">
+
+            <h2>My Menu</h2>
+
+            <p id="menu-status" role="status"></p>
+
+            <div id="my-menu">
+            </div>
+
+        </aside>
+
+    </main>
+
+    <dialog id="details-dialog">
+
+        <form method="dialog">
+
+            <button class="close-button">
+                Close
+            </button>
+
+        </form>
+
+        <div id="meal-details">
+        </div>
+
+    </dialog>
+
+    <dialog id="edit-dialog">
+
+        <form id="edit-form">
+
+            <h2>Edit Menu Item</h2>
+
+            <label for="edit-name">Name</label>
+            <input id="edit-name" name="name" required>
+
+            <label for="edit-category">Category</label>
+            <input id="edit-category" name="category" required>
+
+            <label for="edit-area">Area</label>
+            <input id="edit-area" name="area" required>
+
+            <div class="card-buttons">
+                <button type="submit">Save changes</button>
+                <button type="button" id="cancel-edit">Cancel</button>
+            </div>
+
+        </form>
+
+    </dialog>
+
+
+
+    <script type="module"
+            src="./dist/app.js">
+    </script>
+
+</body>
+
+</html>

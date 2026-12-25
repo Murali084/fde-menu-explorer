@@ -1,0 +1,12 @@
+{
+  "name": "menu-explorer",
+  "version": "1.0.0",
+  "description": "Testleaf Week 3 Menu Explorer",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  }
+}

@@ -1,0 +1,23 @@
+{}
+{
+  "meals": [
+    {
+      "idMeal": "101",
+      "strMeal": "Chicken Curry",
+      "strCategory": "Chicken",
+      "strArea": "Indian",
+      "strMealThumb": "",
+      "strInstructions": "Prepare the ingredients and cook the curry.",
+      "strIngredient1": "Chicken",
+      "strMeasure1": "500 grams",
+      "strIngredient2": "Garlic",
+      "strMeasure2": "3 cloves",
+      "strIngredient3": "Onion",
+      "strMeasure3": "2",
+      "strIngredient4": "   ",
+      "strMeasure4": "",
+      "strIngredient5": null,
+      "strMeasure5": null
+    }
+  ]
+}
